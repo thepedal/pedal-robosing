@@ -1,5 +1,7 @@
 # Pedal RoboSing
 
+![The phrase editor: lyrics typed one line per phrase, with the melody of the selected line drawn as blocks on a piano-roll grid](docs/phrase-editor.png)
+
 A vocal-tract instrument for ReBuzz. Text is the score for timbre: typed phrases
 are compiled into mouth movement, and notes play that movement a syllable or a
 phoneme at a time, in step with the tempo, or scrubbed like a wavetable. The

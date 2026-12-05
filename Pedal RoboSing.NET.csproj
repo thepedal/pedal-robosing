@@ -61,6 +61,7 @@
     <None Remove="gen_presets.py" />
     <None Remove="tools\**" />
     <None Remove="examples\**" />
+    <None Remove="docs\**" />
   </ItemGroup>
 
   <!-- Build §1.3 / §3.5.1: deploy the dll and the auto-load preset bundle to
